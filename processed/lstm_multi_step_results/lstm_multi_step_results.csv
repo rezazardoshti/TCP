@@ -1,0 +1,2 @@
+model,feature_set,prediction_type,prediction_steps,MAE,RMSE,Mean Euclidean Error,Median Euclidean Error,Max Euclidean Error
+LSTM,Physics-guided,Multi-step,20,50.2255134401243,69.02571299732374,103.48003209420969,84.68705070615908,302.3196590787313

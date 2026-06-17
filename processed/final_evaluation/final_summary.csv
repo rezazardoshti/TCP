@@ -1,0 +1,4 @@
+Category,Model,Feature Set,Mean Euclidean Error
+Best Baseline,Constant Acceleration,Physics-based,0.0063705869225487
+Best Deep Learning Model,LSTM,Position-only,31.22390168373
+Best Overall Model,Constant Acceleration,Physics-based,0.0063705869225487
