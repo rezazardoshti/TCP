@@ -1,0 +1,3 @@
+model_family,model,feature_set,n_test,euclidean_error_mean,euclidean_error_median,rmse_mean_xyz,mae_mean_xyz
+Baseline,Baseline_constant_acceleration,act_physics,2478,0.0053441408090293,0.0048220003955066,0.0035191283095628,0.0026887494605034
+Baseline,Baseline_constant_acceleration,position,2478,0.0053441408090293,0.0048220003955066,0.0035191283095628,0.0026887494605034

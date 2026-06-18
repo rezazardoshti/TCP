@@ -1,0 +1,9 @@
+model_family,feature_set,model,euclidean_error_mean,rmse_mean_xyz,mae_mean_xyz
+ANN,act_physics,ANN,103.70069,76.700264,49.499275
+ANN,position,ANN,106.46232,87.40214,56.961964
+Baseline,act_physics,Baseline_constant_acceleration,0.0053441408090293,0.0035191283095628,0.0026887494605034
+Baseline,position,Baseline_constant_acceleration,0.0053441408090293,0.0035191283095628,0.0026887494605034
+GRU,act_physics,GRU,52.81093,41.529903,26.454132
+GRU,position,GRU,39.955883,24.152464,18.706274
+LSTM,act_physics,LSTM,53.663616,42.926846,25.310059
+LSTM,position,LSTM,44.717052,34.357113,21.419836

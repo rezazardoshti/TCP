@@ -1,0 +1,3 @@
+model,feature_set,n_test,mae_x,mae_y,mae_z,mae_mean_xyz,rmse_x,rmse_y,rmse_z,rmse_mean_xyz,euclidean_error_mean,euclidean_error_median,euclidean_error_p95,euclidean_error_max
+LSTM,position,2478,32.100548,14.952087,17.206873,21.419836,51.971626,21.090584,19.883934,34.357113,44.717052,30.658806,158.33855,175.32854
+LSTM,act_physics,2478,35.603672,13.832816,26.493689,25.310059,65.67261,16.58752,30.661123,42.926846,53.663616,35.95076,205.24728,214.00502

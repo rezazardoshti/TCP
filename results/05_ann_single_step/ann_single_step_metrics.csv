@@ -1,0 +1,3 @@
+model,feature_set,n_test,mae_x,mae_y,mae_z,mae_mean_xyz,rmse_x,rmse_y,rmse_z,rmse_mean_xyz,euclidean_error_mean,euclidean_error_median,euclidean_error_p95,euclidean_error_max
+ANN,act_physics,2478,71.86161,37.718674,38.917538,49.499275,114.20295,44.551846,51.20167,76.700264,103.70069,70.6429,329.13123,357.3601
+ANN,position,2478,69.7325,58.352627,42.80077,56.961964,100.53677,96.45496,59.21314,87.40214,106.46232,72.49205,420.22952,451.58765

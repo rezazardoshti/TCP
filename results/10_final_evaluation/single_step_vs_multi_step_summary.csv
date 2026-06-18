@@ -1,0 +1,2 @@
+evaluation_type,model,model_family,feature_set,euclidean_error_mean,rmse_mean_xyz,mae_mean_xyz
+best_single_step,Baseline_constant_acceleration,Baseline,act_physics,0.0053441408090293,0.0035191283095628,0.0026887494605034

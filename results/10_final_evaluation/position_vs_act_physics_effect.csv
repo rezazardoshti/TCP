@@ -1,0 +1,5 @@
+model_family,best_position_model,best_act_physics_model,position_euclidean_error_mean,act_physics_euclidean_error_mean,absolute_improvement,relative_improvement_percent,act_physics_better
+ANN,ANN,ANN,106.46232,103.70069,2.761630000000011,2.593997575855956,True
+Baseline,Baseline_constant_acceleration,Baseline_constant_acceleration,0.0053441408090293,0.0053441408090293,0.0,0.0,False
+GRU,GRU,GRU,39.955883,52.81093,-12.855046999999999,-32.1731020185438,False
+LSTM,LSTM,LSTM,44.717052,53.663616,-8.946563999999995,-20.007052343253743,False

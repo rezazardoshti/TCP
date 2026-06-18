@@ -1,0 +1,4 @@
+research_question,answer
+Does velocity and acceleration improve TCP prediction compared with position-only input?,Mixed. act_physics improved 1/4 comparable model families; mean relative change = -12.40%.
+Which single-step model performs best?,Baseline with feature set act_physics achieved the lowest mean Euclidean error (0.0053441408090293).
+How does multi-step LSTM compare with the best single-step model?,Not evaluated yet because notebook 09 metrics were not found.

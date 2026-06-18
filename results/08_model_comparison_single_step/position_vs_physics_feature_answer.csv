@@ -1,0 +1,5 @@
+model_family,comparison,position_error,act_physics_error,absolute_error_change,improvement_percent,interpretation
+ANN,act_physics vs position,106.46232,103.70069,-2.761630000000011,2.593997575855956,better than position
+Baseline,act_physics vs position,0.0053441408090293,0.0053441408090293,0.0,0.0,worse than position
+GRU,act_physics vs position,39.955883,52.81093,12.855046999999999,-32.1731020185438,worse than position
+LSTM,act_physics vs position,44.717052,53.663616,8.946563999999995,-20.007052343253743,worse than position
